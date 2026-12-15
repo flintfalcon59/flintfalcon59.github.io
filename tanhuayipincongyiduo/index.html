@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花一品_探花一品梨花节_探花一品翠冠梨种植基地</title>
+<meta name="description" content="探花一品源自优质产区，专注翠冠梨与早熟梨种植、分级与冷链配送，带来清甜多汁的时令鲜果与梨花节采摘体验。">
+<meta name="keywords" content="探花一品,翠冠梨,梨花节,梨园采摘,早熟梨,鲜果直供">
+<link rel="canonical" href="https://www.tanhuayipin.example/">
+<meta property="og:title" content="探花一品｜清甜时令鲜果与梨园生活">
+<meta property="og:description" content="探花一品梨园，从春季赏花到夏季尝梨，一站式体验翠冠梨的种植、采摘与鲜果直供。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"探花一品",
+  "alternateName":"探花一品梨园",
+  "url":"https://www.tanhuayipin.example/",
+  "logo":"https://www.tanhuayipin.example/logo.png",
+  "description":"探花一品专注翠冠梨与早熟梨种植、分级与冷链配送，提供梨花节观赏、梨园采摘和时令鲜果直供服务。",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"浙江省","addressLocality":"嘉兴市","streetAddress":"梨园大道88号"},
+  "contactPoint":{"@type":"ContactPoint","telephone":"+86-573-8888-6688","contactType":"customer service"},
+  "sameAs":["https://www.tanhuayipin.example/weibo","https://www.tanhuayipin.example/shop"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6b52;
+  --brand-2:#2f9e77;
+  --brand-3:#bfe6d4;
+  --accent:#e07a3f;
+  --accent-2:#f2b155;
+  --ink:#1d2a26;
+  --ink-2:#41504b;
+  --line:#dfe7e3;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --shadow:0 12px 32px rgba(24,80,62,.12);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:var(--ink)}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand);color:#eef9f4;font-size:.86rem;
+  padding:.5rem 5vw;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.topbar span{opacity:.95}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.7rem 5vw;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.32rem;letter-spacing:.02em;color:var(--brand);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:conic-gradient(from 200deg,var(--brand-2),var(--brand),var(--accent-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;transition:.22s;
+}
+nav.main a:hover,nav.main a:focus,nav.main a.active{
+  background:var(--brand-3);color:var(--brand);text-decoration:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+
+/* 主视觉 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#124a3a 0%,#1f6b52 45%,#3fa87f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(242,177,85,.38),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(191,230,212,.25),transparent 50%);
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:4.5rem 5vw 3.6rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero h1{font-size:2.6rem;letter-spacing:.01em;margin-bottom:.5em}
+.hero p.lead{font-size:1.06rem;color:#e4f5ed;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-size:.96rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9662f;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#dff2ea;margin-top:.7rem;text-align:center}
+
+/* 通用区块 */
+section{max-width:1200px;margin:0 auto;padding:4rem 5vw}
+.sec-head{max-width:52em;margin-bottom:2.2rem}
+.sec-head .eyebrow{
+  color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.sec-head h2{font-size:2rem;margin-top:.3rem}
+.sec-head p{color:var(--ink-2)}
+
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card h3{font-size:1.16rem;color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .num{
+  font-size:.78rem;font-weight:700;color:var(--brand-2);letter-spacing:.1em;
+  display:block;margin-bottom:.5rem;
+}
+
+/* 特色图片带 */
+.band{
+  background:linear-gradient(180deg,#eef7f2,#f6faf8);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.band-inner{max-width:1200px;margin:0 auto;padding:3.6rem 5vw}
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.media-grid figure{margin:0;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:.25s}
+.media-grid figure:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.media-grid img{aspect-ratio:16/11;object-fit:cover}
+.media-grid figcaption{padding:.9rem 1.1rem;font-size:.9rem;color:var(--ink-2)}
+.media-grid figcaption strong{display:block;color:var(--brand);font-size:1rem;margin-bottom:.15rem}
+
+/* 梨种对比 */
+.compare-wrap{overflow-x:auto}
+table.compare{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;font-size:.94rem;min-width:560px}
+table.compare th,table.compare td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+table.compare thead th{background:var(--brand);color:#fff;font-weight:600}
+table.compare tbody tr:nth-child(even){background:#f5fbf8}
+table.compare tbody tr:hover{background:var(--brand-3)}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.item-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s}
+.item-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.item-card .meta{font-size:.82rem;color:var(--brand-2);font-weight:600;letter-spacing:.05em}
+.item-card h3{font-size:1.1rem;margin:.4rem 0 .5rem}
+.item-card p{font-size:.93rem;color:var(--ink-2)}
+.item-card .row{display:flex;align-items:center;gap:.7rem;margin-top:.9rem;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  background:#f2f8f5;border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .85rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:#fdece2;border-color:var(--accent);color:#b7561f}
+.fav-btn.faved{background:#e6f4ec;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.tag-label{font-size:.78rem;background:var(--brand-3);color:var(--brand);padding:.2rem .6rem;border-radius:6px}
+
+/* 时间轴 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-3)}
+.timeline .tl-item{position:relative;padding-bottom:1.7rem}
+.timeline .tl-item::before{
+  content:"";position:absolute;left:-1.95rem;top:.45rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px #e6f4ec;
+}
+.timeline h3{font-size:1.06rem;margin-bottom:.25rem}
+.timeline .when{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.timeline p{font-size:.94rem;color:var(--ink-2);margin-bottom:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f3faf6}
+.faq-q .arrow{color:var(--brand-2);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1.1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-2);margin:0}
+
+/* 数据带 */
+.stats{background:var(--brand);color:#eaf7f1;border-radius:calc(var(--radius) + 6px);padding:2.6rem 2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stats .n{font-size:2.1rem;font-weight:800;color:#fff;display:block;line-height:1.2}
+.stats .t{font-size:.9rem;opacity:.9}
+
+/* 订阅表单 */
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input[type=email]{
+  flex:1 1 14rem;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;font-family:inherit;
+}
+.subscribe input[type=email]:focus{border-color:var(--brand-2)}
+.subscribe .note{font-size:.82rem;color:var(--ink-2);margin-top:.7rem}
+.form-msg{font-size:.88rem;color:var(--brand-2);font-weight:600;margin-top:.6rem;min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#12362c;color:#cfe6dc;margin-top:3rem}
+.foot-inner{max-width:1200px;margin:0 auto;padding:3rem 5vw 2rem;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site a{color:#cfe6dc;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding:1rem 5vw;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;max-width:1200px;margin:0 auto;color:#9dc2b4}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(18,54,44,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand-2)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,18px);
+  background:#12362c;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:3.4rem}
+  .hero h1{font-size:2.2rem}
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr}
+  .foot-inner{grid-template-columns:1fr 1fr}
+  .media-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  nav.main.open{max-height:26rem}
+  nav.main ul{flex-direction:column;gap:.2rem;padding:.6rem 0 1rem}
+  nav.main a{padding:.6rem .9rem;border-radius:10px}
+  .hero h1{font-size:1.85rem}
+  .hero-inner{padding:3rem 5vw 2.6rem}
+  .g3,.g2,.g4,.media-grid{grid-template-columns:1fr}
+  section{padding:3rem 5vw}
+  .sec-head h2{font-size:1.6rem}
+  .stats{grid-template-columns:repeat(2,1fr);padding:2rem 1.2rem}
+  .foot-inner{grid-template-columns:1fr}
+  .subscribe{padding:1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <span>探花一品 · 梨园开放季｜即时沟通：0573-8888-6688</span>
+  <span>顺丰冷链直发，48小时从枝头到餐桌</span>
+</div>
+
+<header class="site">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="探花一品首页">
+      <span class="mark" aria-hidden="true">梨</span>探花一品
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#variety">梨种档案</a></li>
+        <li><a href="#season">梨花节</a></li>
+        <li><a href="#goods">当季鲜果</a></li>
+        <li><a href="#exp">采果攻略</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="tag">春季赏梨花 · 夏季尝脆梨 · 全年可溯源</span>
+        <h1>探花一品：从一朵梨花到一口清甜</h1>
+        <p class="lead">探花一品扎根江南沙壤梨园，以翠冠梨、早熟梨为主栽品种，坚持疏果定产、枝头现摘、分级冷链。我们让赏花、采摘、尝鲜成为一条完整的时令生活线，也让每一只梨都有清晰的生长记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#goods">查看当季鲜果</a>
+          <a class="btn btn-ghost" href="#season">预约梨花节</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1629828874516-31e5ae99f6c8?auto=format&fit=crop&w=900&q=70" alt="探花一品梨园中成串悬挂的翠冠梨" loading="eager" width="900" height="675">
+        <figcaption>探花一品南坡园：翠冠梨挂果期实拍</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 品牌故事 -->
+  <section id="brand">
+    <div class="sec-head">
+      <span class="eyebrow">Brand Story</span>
+      <h2>探花一品的梨园，为什么值得等一年</h2>
+      <p>一片梨园的品质，取决于土壤、树龄、修枝和采摘时机。探花一品把这几件事拆成可执行的步骤，也把结果交给时间。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="num">01 / 土壤</span>
+        <h3>沙壤地的透气与回甜</h3>
+        <p>探花一品梨园位于缓坡沙壤地带，土层疏松、排水顺畅，钾含量较稳定。沙壤让梨树的根系呼吸充分，也让果实在成熟阶段积累糖分时不被过多水分稀释，形成脆而不干、甜而清爽的口感。</p>
+      </article>
+      <article class="card">
+        <span class="num">02 / 树龄</span>
+        <h3>十年以上老树定产</h3>
+        <p>探花一品对结果树实行限产管理，单株留果数量按树势分配，避免大小年。老树的果实纤维更细，果肉紧实；限产则让分配到每一只梨上的养分更集中，也让熟度更接近一致。</p>
+      </article>
+      <article class="card">
+        <span class="num">03 / 采摘</span>
+        <h3>看糖度不看日历</h3>
+        <p>每个批次采摘前都会抽检折光糖度，达到探花一品的内控标准才开园。采摘时段安排在清晨，果温低、失水少；入库后分级称重，按果径与外形分流，让消费者收到的每一只梨都符合预期。</p>
+      </article>
+      <article class="card">
+        <span class="num">04 / 分级</span>
+        <h3>果径、外观、口感三重筛</h3>
+        <p>探花一品的分级不只做大小。除果径外，还会剔除磕碰、畸形与表面瑕疵，并对可食率与脆度做批次记录，最终以"一品""二品"两条等级线进入销售，说明清晰，选择从容。</p>
+      </article>
+      <article class="card">
+        <span class="num">05 / 冷链</span>
+        <h3>48小时从枝头到餐桌</h3>
+        <p>预冷环节先降果温再装箱，配合透气果托与纸箱缓冲，减少运输途中的挤压与闷热。探花一品的发货节奏与快递班次对齐，多数订单在48小时内完成揽收与到达。</p>
+      </article>
+      <article class="card">
+        <span class="num">06 / 溯源</span>
+        <h3>每一箱都有一张生长记录</h3>
+        <p>探花一品为每批鲜果生成批次码，记录疏果日期、抽检糖度、采摘时间与分级结果。扫码即可查看这一箱梨来自哪片园子、哪棵树龄区间，信息透明，吃得安心。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 图片带 -->
+  <div class="band">
+    <div class="band-inner">
+      <div class="sec-head">
+        <span class="eyebrow">In the Orchard</span>
+        <h2>走进探花一品梨园的三个瞬间</h2>
+        <p>赏花、疏果、摘梨，是探花一品一年里最重要的三段时间。它们决定了春天的期待，也决定了夏天的味道。</p>
+      </div>
+      <div class="media-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489447068241-b3490214e879?auto=format&fit=crop&w=800&q=70" alt="探花一品梨园春季梨花盛开的景象" loading="lazy" width="800" height="550">
+          <figcaption><strong>三月梨花白</strong>探花一品梨花节期间，树冠被白色花瓣覆盖，风一过便落成一条花径。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1591160690555-5debfba289f0?auto=format&fit=crop&w=800&q=70" alt="果农在探花一品梨园进行疏果作业" loading="lazy" width="800" height="550">
+          <figcaption><strong>四月疏果忙</strong>探花一品的人工疏果把多余的幼果摘除，让保留的果实获得更充分的光照与营养。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=800&q=70" alt="探花一品刚采摘的翠冠梨堆放在竹筐中" loading="lazy" width="800" height="550">
+          <figcaption><strong>七月摘脆梨</strong>清晨采摘的翠冠梨带着露水入筐，随后进入预冷与分级环节。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- 梨种档案 -->
+  <section id="variety">
+    <div class="sec-head">
+      <span class="eyebrow">Variety Notes</span>
+      <h2>探花一品的梨种档案：怎么选才对味</h2>
+      <p>同在一片梨园，不同品种的成熟期、口感与吃法差别明显。探花一品把主要品种整理成对照表，方便按口味与时间挑选。</p>
+    </div>
+    <div class="compare-wrap">
+      <table class="compare">
+        <caption class="sr-only" style="position:absolute;left:-9999px">探花一品主要梨品种对照表</caption>
+        <thead>
+          <tr><th scope="col">品种</th><th scope="col">成熟期</th><th scope="col">口感特点</th><th scope="col">推荐吃法</th><th scope="col">探花一品建议</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>翠冠梨</td><td>7月上旬至中旬</td><td>果肉细脆，汁水充沛，甜度稳定</td><td>鲜食、冰镇、梨汤</td><td>首选鲜食，适合家庭常备</td></tr>
+          <tr><td>早熟梨</td><td>6月下旬</td><td>清甜爽口，果皮略薄</td><td>直接生食、沙拉</td><td>尝鲜期短，建议尽早下单</td></tr>
+          <tr><td>圆黄梨</td><td>8月中下旬</td><td>肉质细腻，香气更足</td><td>切片拼盘、烘焙</td><td>适合中秋前后送礼</td></tr>
+          <tr><td>丰水梨</td><td>9月上旬</td><td>水分高，甜味柔和</td><td>榨汁、炖煮</td><td>适合炖梨与家庭饮品</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1.4rem;color:var(--ink-2);font-size:.95rem">探花一品建议按"先鲜食、后炖煮"的顺序安排家庭库存：翠冠梨与早熟梨适合在到货后三至五天内吃完；圆黄梨与丰水梨耐放一些，可用于周末的梨汤或甜品。所有品种均按批次标注采摘日期，方便安排食用节奏。</p>
+  </section>
+
+  <!-- 梨花节 -->
+  <section id="season">
+    <div class="sec-head">
+      <span class="eyebrow">Pear Blossom Festival</span>
+      <h2>探花一品梨花节：一场关于春天的约定</h2>
+      <p>每年三月，探花一品梨园进入花期。梨花节不是简单的观花活动，而是一条从赏花到认树、从记录到开园的完整动线。</p>
+    </div>
+    <div class="grid g2">
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="when">三月上旬</span>
+          <h3>花期预报与开园</h3>
+          <p>探花一品根据积温与花芽状态发布花期预报，分阶段开放赏花通道，避免集中涌入造成踩踏与折枝。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">三月中旬</span>
+          <h3>花径漫步与摄影</h3>
+          <p>梨园设置三条不同长度的花径，沿途标注树龄与品种。游客可以拍摄梨花与树形，也可以在现场领取探花一品的赏花手册。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">三月下旬</span>
+          <h3>认养与记录</h3>
+          <p>梨花节期间开放单株认养与半株认养，认养人可获得生长记录与开园提醒，并在采摘季优先到园体验。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">七月中旬</span>
+          <h3>采摘季闭环</h3>
+          <p>从花期走到采摘季，认养树的结果会以专属编号装箱发出。探花一品梨花节由此从"看一眼"变成"参与一年"。</p>
+        </div>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;justify-content:center">
+        <h3>梨花节小贴士</h3>
+        <p>1. 花期受气温影响，建议出发前查看探花一品发布的当日花况。<br>
+           2. 园内地面为沙壤，雨后略滑，建议穿平底鞋。<br>
+           3. 赏花请勿攀折枝条，探花一品在花径入口设有取景提示牌。<br>
+           4. 周末客流较大，建议选择上午九点前或下午三点后入园。<br>
+           5. 带儿童同行可提前预约画花扇的亲子时段，名额有限。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section style="padding-top:0">
+    <div class="stats" role="list" aria-label="探花一品梨园数据">
+      <div role="listitem"><span class="n">320</span><span class="t">亩自有梨园</span></div>
+      <div role="listitem"><span class="n">12</span><span class="t">年树龄以上老树占比</span></div>
+      <div role="listitem"><span class="n">48h</span><span class="t">冷链送达时效</span></div>
+      <div role="listitem"><span class="n">100%</span><span class="t">批次可溯源的鲜果</span></div>
+    </div>
+  </section>
+
+  <!-- 当季鲜果 -->
+  <section id="goods">
+    <div class="sec-head">
+      <span class="eyebrow">Seasonal Picks</span>
+      <h2>当季鲜果：按口味筛一筛</h2>
+      <p>探花一品按成熟批次上架，点击下方标签可按口味与用途筛选，也可以对喜欢的条目点赞或收藏，方便稍后回来查看。</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="鲜果筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="crisp">脆爽鲜食</button>
+      <button class="chip" data-filter="juicy">高汁解渴</button>
+      <button class="chip" data-filter="cook">炖煮甜品</button>
+      <button class="chip" data-filter="gift">礼盒送礼</button>
+    </div>
+    <div class="grid g3" id="goodsGrid">
+      <article class="item-card" data-cat="crisp gift">
+        <span class="meta">7月上旬 · 一品等级</span>
+        <h3>翠冠梨 · 精选果</h3>
+        <p>果径与外形双筛，肉质细脆，入口清甜。适合家庭日常鲜食，也适合作探花一品的中秋前礼盒。</p>
+        <div class="row">
+          <span class="tag-label">脆爽鲜食</span>
+          <button class="like-btn" data-like="0">👍 点赞 <span class="count">128</span></button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="item-card" data-cat="juicy crisp">
+        <span class="meta">6月下旬 · 尝鲜批次</span>
+        <h3>早熟梨 · 尝鲜装</h3>
+        <p>一年里最早成熟的批次，果皮薄、汁水足，适合在初夏解渴。数量有限，通常一周内售完。</p>
+        <div class="row">
+          <span class="tag-label">高汁解渴</span>
+          <button class="like-btn" data-like="0">👍 点赞 <span class="count">96</span></button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="item-card" data-cat="gift crisp">
+        <span class="meta">8月中下旬 · 香气型</span>
+        <h3>圆黄梨 · 香韵礼盒</h3>
+        <p>果肉细腻，香气更明显，切片后不易氧化。探花一品以双层果托包装，适合中秋前后走亲访友。</p>
+        <div class="row">
+          <span class="tag-label">礼盒送礼</span>
+          <button class="like-btn" data-like="0">👍 点赞 <span class="count">74</span></button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="item-card" data-cat="juicy cook">
+        <span class="meta">9月上旬 · 高水分</span>
+        <h3>丰水梨 · 家庭装</h3>
+        <p>水分充足、甜味柔和，直接榨汁或与冰糖同炖都很合适。探花一品建议整箱存放于阴凉处。</p>
+        <div class="row">
+          <span class="tag-label">炖煮甜品</span>
+          <button class="like-btn" data-like="0">👍 点赞 <span class="count">58</span></button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="item-card" data-cat="cook juicy">
+        <span class="meta">全年供应 · 原料果</span>
+        <h3>雪梨膏 · 家庭装</h3>
+        <p>选用丰水梨与翠冠梨慢火熬制，果肉与汤汁分明，温水冲开即可饮用，适合秋冬时节的日常滋补。</p>
+        <div class="row">
+          <span class="tag-label">炖煮甜品</span>
+          <button class="like-btn" data-like="0">👍 点赞 <span class="count">112</span></button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="item-card" data-cat="gift crisp">
+        <span class="meta">花期限定 · 认养权益</span>
+        <h3>梨花认养 · 单株计划</h3>
+        <p>在探花一品梨花节认养一棵梨树，获得整年生长记录、开园提醒与采摘季优先到园体验资格。</p>
+        <div class="row">
+          <span class="tag-label">礼盒送礼</span>
+          <button class="like-btn" data-like="0">👍 点赞 <span class="count">163</span></button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+    <p id="noResult" style="display:none;color:var(--ink-2);margin-top:1.4rem">当前筛选条件下暂未找到对应鲜果，换个标签看看，或直接联系探花一品客服询问当季批次。</p>
+  </section>
+
+  <!-- 采摘体验 -->
+  <section id="exp">
+    <div class="sec-head">
+      <span class="eyebrow">Pick &amp; Taste</span>
+      <h2>采果攻略：把周末交给探花一品梨园</h2>
+      <p>采摘不是为了摘得多，而是为了摘得对。探花一品把园内动线、成熟判断和采摘后的处理方式写清楚，第一次来也能从容上手。</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>开园节奏与预约</h3>
+        <p>探花一品梨园按批次开园，每批次成熟度达标后提前两天公布开放时间。采摘时段分为上午与下午两场，建议通过官方渠道预约，减少排队等待。开园期间园内提供果篮与剪刀，采摘工具使用后请归还到回收点。</p>
+      </div>
+      <div class="card">
+        <h3>怎么判断梨熟没熟</h3>
+        <p>看三个信号：果皮由青转淡、果柄基部略有松动、靠近果柄处香气明显。探花一品在每行果树旁设有成熟标识牌，标注当前可采批次，按牌采摘即可，无需反复试探。</p>
+      </div>
+      <div class="card">
+        <h3>采摘后的处理</h3>
+        <p>采摘下来的梨不要立即清洗，保持表面干爽，用透气袋或纸箱带回。到家后先冷藏两小时再食用，口感更脆；若需存放，冷藏温度建议控制在零度到五度之间，避免与味道浓重的食材叠放。</p>
+      </div>
+      <div class="card">
+        <h3>亲子与团队安排</h3>
+        <p>探花一品为亲子家庭准备了梨花手作与梨树认养讲解时段；企业团队可预约半日采摘与梨汤体验。团队到场前请提前告知人数，园内会按路线分批引导，避免通道拥堵。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问答</h2>
+      <p>关于探花一品梨园、鲜果发货与梨花节的常见问题，点开即可查看。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">探花一品的翠冠梨什么时候最甜？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>翠冠梨通常在七月上旬进入最佳赏味期，此时果肉脆度与糖度都较稳定。探花一品会按批次抽检糖度，达到内控标准后才会安排发货，收到后建议三至五天内食用完毕。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">梨花节需要提前预约吗？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>建议预约。梨花节周末客流较大，探花一品按时间段分批放行，预约后可优先进入花径。若遇天气变化，园方会在官方渠道发布花况与调整通知。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">鲜果运输途中磕碰怎么办？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>探花一品采用预冷加透气果托的包装方式，能减少大部分运输挤压。如收到后仍有明显磕碰，请保留包装与批次码并联系客服，我们会根据实际情况安排补发或退款。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">认养的梨树能亲自来摘吗？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>可以。认养人会在采摘季前收到开园提醒，可预约到园采摘。若无法到园，探花一品会在成熟批次按认养编号装箱发出，并附带这一季的生长记录。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">梨可以放多久，怎么保存更好？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>翠冠梨与早熟梨建议冷藏保存，三至五天内口感最佳；丰水梨与圆黄梨耐放一些，可整箱置于阴凉通风处。保存前不要清洗，避免表皮水分导致加速变质。</p></div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section style="padding-top:0">
+    <div class="subscribe">
+      <div>
+        <h2 style="font-size:1.5rem">订阅探花一品时令提醒</h2>
+        <p style="color:var(--ink-2);font-size:.95rem">留下邮箱，我们会在梨花节开园、首批翠冠梨成熟与采摘季预约开始时提醒你，一年不超过六次，不做无关推送。</p>
+      </div>
+      <div>
+        <form id="subForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button type="submit" class="btn btn-primary">订阅提醒</button>
+        </form>
+        <div class="form-msg" id="subMsg" role="status" aria-live="polite"></div>
+        <p class="note">我们尊重你的隐私，随时可退订。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="foot-inner">
+    <div>
+      <h4>探花一品</h4>
+      <p style="font-size:.9rem;color:#a8cdbf;margin-bottom:.8rem">探花一品梨园，专注翠冠梨与早熟梨的种植、分级与冷链直供，也把梨花节的春日体验带到每一个可以到达的时节。</p>
+      <p style="font-size:.86rem;color:#8fb6a7">地址：嘉兴市梨园大道88号<br>电话：0573-8888-6688</p>
+    </div>
+    <div>
+      <h4>了解品牌</h4>
+      <ul>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#variety">梨种档案</a></li>
+        <li><a href="#season">梨花节</a></li>
+        <li><a href="#exp">采摘攻略</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>鲜果与服务</h4>
+      <ul>
+        <li><a href="#goods">当季鲜果</a></li>
+        <li><a href="#goods">礼盒与认养</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>互动</h4>
+      <ul>
+        <li><button class="fav-btn" id="copyLink" style="cursor:pointer">复制本页链接</button></li>
+        <li><a href="#season">预约梨花节</a></li>
+        <li><a href="#goods">查看批次</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 探花一品 保留所有权利</span>
+    <span>探花一品 · 梨园实拍与批次信息仅作展示</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id], #top');
+  var navLinks = mainNav.querySelectorAll('a');
+  function updateActive(){
+    var y = window.scrollY + 120;
+    var currentId = 'top';
+    document.querySelectorAll('section[id]').forEach(function(sec){
+      if(sec.offsetTop <= y) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', href === '#' + currentId);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+
+  /* 筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#goodsGrid .item-card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var cats = (card.getAttribute('data-cat') || '').split(' ');
+        var show = (f === 'all') || cats.indexOf(f) !== -1;
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      noResult.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      if(isNaN(base)) base = parseInt(countEl.textContent, 10);
+      var val = liked ? base + 1 : base;
+      countEl.textContent = val;
+      var n = parseInt(btn.querySelector('.count').textContent, 10);
+      btn.innerHTML = '👍 ' + (liked ? '已赞 ' : '点赞 ') + '<span class="count">' + n + '</span>';
+      if(liked){ btn.setAttribute('data-like', base); }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    if(btn.id === 'copyLink') return;
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已收藏这条探花一品鲜果' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#c05a26';
+      return;
+    }
+    subMsg.style.color = '';
+    subMsg.textContent = '订阅成功，探花一品会在开园前通过 ' + email + ' 提醒你。';
+    subForm.reset();
+    showToast('订阅成功，感谢关注探花一品');
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
